@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>expense tracker</title>
+    <link rel="stylesheet" href="styles.css"></link>
     <script src="expense-tracker.js" defer></script>
 </head>
 <body>
@@ -11,18 +12,18 @@
         <h1>expense tracker</h1>
         <div>
             <h3> enter expense</h3>
-            <div>
-                <div>
+            <div id="expense-div">
+                <div class="expense-input">
                     <label>Name:</label>
                     <input id="input">
                 </div>
                
-                <div>
-                    <label>Amount</label>
+                <div class="expense-input">
+                    <label>Amount:</label>
                     <input id="input">
                 </div>
 
-                <div>
+                <div class="expense-input">
                     <label for="pet-select">Category:</label>
                     <select name="pets" id="pet-select">
                     <option value="">--Select a category--</option>
@@ -35,7 +36,7 @@
                   </select>
                 </div>
             </div>
-            <button id="btn-input">submit</button>
+            <button id="btn-input">Submit</button>
         </div>
     </div>
     

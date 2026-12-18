@@ -1,0 +1,31 @@
+
+.expense-input {
+    display: grid;
+    gap:8px;
+}
+
+#expense-div{
+    display: grid;
+    gap:10px;
+}
+
+#pet-select{
+    margin-bottom: 20px;
+    width: 14vw;
+    height: 4vh;
+}
+
+#input{
+    width: 14vw;
+    height: 3vh;
+}
+
+#btn-input{
+    width: 14vw;
+    height: 5vh;
+    font-size: 15px;
+    background-color: rgb(59, 59, 253);
+    color: white;
+    border: none;
+    border-radius: 4px;
+}

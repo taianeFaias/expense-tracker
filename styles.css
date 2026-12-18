@@ -1,28 +1,29 @@
 
 .expense-input {
     display: grid;
-    gap:8px;
+    gap:10px;
 }
 
 #expense-div{
     display: grid;
-    gap:10px;
+    gap:8px;
 }
 
-#pet-select{
+#category-select{
     margin-bottom: 20px;
-    width: 14vw;
-    height: 4vh;
+    width: 180px;
+    height: 36px;
 }
 
-#input{
-    width: 14vw;
-    height: 3vh;
+#name-input,
+#amount-input{
+    width: 180px;
+    height: 30px;
 }
 
 #btn-input{
-    width: 14vw;
-    height: 5vh;
+    width: 180px;
+    height: 36px;
     font-size: 15px;
     background-color: rgb(59, 59, 253);
     color: white;

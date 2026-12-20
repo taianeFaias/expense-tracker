@@ -13,8 +13,14 @@
         <section>
             <h3> enter expense</h3>
             <div id="expense-div">
+
                 <div class="expense-input">
-                    <label>Name:</label>
+                    <label>Date:</label>
+                    <input id="data-input">
+                </div>
+
+                <div class="expense-input">
+                    <label>Description:</label>
                     <input id="name-input">
                 </div>
                
@@ -35,9 +41,26 @@
                     <option value="dentist">Dentist</option>
                   </select>
                 </div>
+
+                <button id="btn-input">Submit</button>
             </div>
-            <button id="btn-input">Submit</button>
+            
         </section>
+    </div>
+    
+    <div>
+        <table id="table" style: border="solid">
+            <tr class="table-row">
+                <th class="table-header">date</th>
+                <th class="table-header">description</th>
+                <th class="table-header">amount</th>
+                <th class="table-header">category</th>
+            </tr>
+
+            <tr>
+
+            </tr>
+        </table>
     </div>
     
 </body>

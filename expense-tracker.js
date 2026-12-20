@@ -2,8 +2,10 @@ const input = document.getElementById("input");
 const btn = document.getElementById("btn-input");
 const nameInput = document.getElementById("name-input");
 const amountInput = document.getElementById("amount-input");
+const dataInput = document.getElementById("data-input");
 const categorySelect = document.getElementById("category-select");
 const mainDiv = document.getElementById("main-div");
+const table = document.getElementById("table");
 
 const userExpents = [];
 
@@ -12,34 +14,46 @@ btn.addEventListener('click', () =>{
     console.log(amountInput.value);
     console.log(categorySelect.value);
 
-    createExpense(nameInput, amountInput, categorySelect);
+    createTable(saveInArray());
 
-    saveInArray();
 
 })
 
-function createExpense (name, amount, category){
-    const div = document.createElement("div");
-    div.innerHTML = "this is a div";
-    div.classList.add("user-expense");
-    document.body.appendChild(div);
+function createTable (){
 
-    const nameParagraph = document.createElement("p");
-    nameParagraph.classList.add("name");
-    div.appendChild(nameParagraph);
-    nameParagraph.textContent = `Name: ${name.value}`;
+    // <tr>
+    //         <td>dkkdkd</td>
+    //         <td>okdokd</td>
+    //         <td></td>
+    //         <td></td>
+    //     </tr>
 
-    const amountParagraph = document.createElement("p");
-    amountParagraph.classList.add("amount");
-    div.appendChild(amountParagraph);
-    amountParagraph.textContent = `Amount: ${amount.value}`;
+    const tableRow = document.createElement("tr");
+    tableRow.classList.add("table-row");
+    table.appendChild(tableRow);
 
-    const categoryParagraph = document.createElement("p");
-    categoryParagraph.classList.add("category");
-    div.appendChild(categoryParagraph);
-    categoryParagraph.textContent = `Category: ${category.value}`;
+    //for (let i = 0; )
 
-    return div;
+    const tableData = document.createElement("td");
+    tableData.classList.add("table-input");
+    tableRow.appendChild(tableData);
+    tableData.textContent = dataInput.value;
+
+    const tableDescription = document.createElement("td");
+    tableDescription.classList.add("table-input");
+    tableRow.appendChild(tableDescription);
+    tableDescription.textContent = nameInput.value;
+
+    const tableAmount = document.createElement("td");
+    tableAmount.classList.add("table-input");
+    tableRow.appendChild(tableAmount);
+    tableAmount.textContent = amountInput.value;
+
+    const tableCategory = document.createElement("td");
+    tableCategory.classList.add("table-input");
+    tableRow.appendChild(tableCategory);
+    tableCategory.textContent = categorySelect.value;
+
 }
 
 function saveInArray(){

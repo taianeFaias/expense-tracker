@@ -1,11 +1,11 @@
 
 .expense-input {
-    display: grid;
+   display: inline;
     gap:10px;
 }
 
 #expense-div{
-    display: grid;
+    
     gap:8px;
 }
 

@@ -21,6 +21,10 @@
     height: 30px;
 }
 
+#btn-input:disabled{
+    background-color: gray;
+}
+
 #btn-input{
     width: 180px;
     height: 36px;
@@ -30,3 +34,4 @@
     border: none;
     border-radius: 4px;
 }
+

@@ -23,24 +23,24 @@
     </div>
 
     <div id="main-div">
-        <h1>expense tracker</h1>
+        <h1>Spending overview</h1>
         <section>
-            <h3> enter expense</h3>
+            <h3>Add an expense</h3>
             <div id="expense-div">
 
                 <div class="expense-input">
                     <label>Date:</label>
-                    <input id="data-input">
+                    <input id="data-input" required>
                 </div>
 
                 <div class="expense-input">
                     <label>Description:</label>
-                    <input id="name-input">
+                    <input id="name-input" required>
                 </div>
                
                 <div class="expense-input">
                     <label>Amount:</label>
-                    <input id="amount-input">
+                    <input id="amount-input" required>
                 </div>
 
                 <div class="expense-input">
@@ -56,7 +56,7 @@
                   </select>
                 </div>
 
-                <button id="btn-input">Submit</button>
+                <button id="btn-input" disabled>Submit</button>
             </div>
             
         </section>
@@ -69,10 +69,6 @@
                 <th class="table-header">description</th>
                 <th class="table-header">amount</th>
                 <th class="table-header">category</th>
-            </tr>
-
-            <tr>
-
             </tr>
         </table>
     </div>

@@ -2,42 +2,23 @@ const input = document.getElementById("input");
 const btn = document.getElementById("btn-input");
 const nameInput = document.getElementById("name-input");
 const amountInput = document.getElementById("amount-input");
-const dataInput = document.getElementById("data-input");
+const dateInput = document.getElementById("data-input");
 const categorySelect = document.getElementById("category-select");
 const mainDiv = document.getElementById("main-div");
 const table = document.getElementById("table");
 
 const userExpents = [];
 
-btn.addEventListener('click', () =>{
-    console.log(nameInput.value);
-    console.log(amountInput.value);
-    console.log(categorySelect.value);
-
-    createTable(saveInArray());
-
-
-})
-
 function createTable (){
-
-    // <tr>
-    //         <td>dkkdkd</td>
-    //         <td>okdokd</td>
-    //         <td></td>
-    //         <td></td>
-    //     </tr>
 
     const tableRow = document.createElement("tr");
     tableRow.classList.add("table-row");
     table.appendChild(tableRow);
 
-    //for (let i = 0; )
-
-    const tableData = document.createElement("td");
-    tableData.classList.add("table-input");
-    tableRow.appendChild(tableData);
-    tableData.textContent = dataInput.value;
+    const tableDate = document.createElement("td");
+    tableDate.classList.add("table-input");
+    tableRow.appendChild(tableDate);
+    tableDate.textContent = dateInput.value;
 
     const tableDescription = document.createElement("td");
     tableDescription.classList.add("table-input");
@@ -59,6 +40,7 @@ function createTable (){
 function saveInArray(){
 
     const expense = {
+        date: dateInput.value,
         name: nameInput.value,
         amount: Number(amountInput.value),
         category: categorySelect.value
@@ -69,5 +51,27 @@ function saveInArray(){
     console.log(userExpents);
 
 }
+
+function checkFields(){
+
+    const hasDate = dateInput.value.trim() !== "";
+    const hasAmount = amountInput.value.trim() !== "";
+    const hasDescription = nameInput.value.trim() !== "";
+    const hasCategory = categorySelect.value !== "";
+
+
+    btn.disabled = !(hasDate && hasAmount && hasDescription && hasCategory);
+
+}
+
+btn.addEventListener('click', () =>{
+    saveInArray()
+    createTable();
+})
+
+dateInput.addEventListener("input", checkFields);
+nameInput.addEventListener("input", checkFields);
+amountInput.addEventListener("input", checkFields);
+categorySelect.addEventListener("change", checkFields);
 
 

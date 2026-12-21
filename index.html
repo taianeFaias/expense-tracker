@@ -8,19 +8,22 @@
     <script src="expense-tracker.js" defer></script>
 </head>
 <body>
-    <header id="nav-top-bar">
-        <p>EXPENSE TRACKER</p>
-    </header>
+    <header id="header">
+        <div id="nav-left-bar">
+            <img src="assets/paw-icon.svg">
+            <ul id="features">
+                <li>Overview</li>
+                <li>Transactions</li>
+                <li>Budget</li>
+                <li>Savings</li>
+            </ul>
+        </div>
 
-    <div id="nav-left-bar">
-        <img>
-        <ul id="features">
-            <li>Overview</li>
-            <li>Transactions</li>
-            <li>Budget</li>
-            <li>Savings</li>
-        </ul>
-    </div>
+        <div id="nav-top-bar">
+            <p>EXPENSE TRACKER</p>
+        </div>
+
+    </header>
 
     <div id="main-div">
         <h1>Spending overview</h1>
@@ -60,18 +63,20 @@
             </div>
             
         </section>
+
+        <div>
+            <table id="table" style: border="solid">
+                <tr class="table-row">
+                    <th class="table-header">date</th>
+                    <th class="table-header">description</th>
+                    <th class="table-header">amount</th>
+                    <th class="table-header">category</th>
+                </tr>
+            </table>
+        </div>
     </div>
     
-    <div>
-        <table id="table" style: border="solid">
-            <tr class="table-row">
-                <th class="table-header">date</th>
-                <th class="table-header">description</th>
-                <th class="table-header">amount</th>
-                <th class="table-header">category</th>
-            </tr>
-        </table>
-    </div>
+    
     
 </body>
 </html>

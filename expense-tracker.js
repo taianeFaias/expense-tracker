@@ -64,9 +64,17 @@ function checkFields(){
 
 }
 
+function cleanInputField(){
+    nameInput.value = "";
+    amountInput.value = "";
+    dateInput.value = "";
+    categorySelect.value = "";
+}
+
 btn.addEventListener('click', () =>{
     saveInArray()
     createTable();
+    cleanInputField();
 })
 
 dateInput.addEventListener("input", checkFields);

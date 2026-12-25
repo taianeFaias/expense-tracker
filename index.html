@@ -26,42 +26,75 @@
     </header>
 
     <div id="main-div">
-        <h1>Spending overview</h1>
-        <section>
-            <h3>Add an expense</h3>
-            <div id="expense-div">
-
-                <div class="expense-input">
-                    <label>Date:</label>
-                    <input id="data-input" required>
-                </div>
-
-                <div class="expense-input">
-                    <label>Description:</label>
-                    <input id="name-input" required>
-                </div>
-               
-                <div class="expense-input">
-                    <label>Amount:</label>
-                    <input id="amount-input" required>
-                </div>
-
-                <div class="expense-input">
-                    <label for="category-select">Category:</label>
-                    <select name="category" id="category-select">
-                    <option value="">--Select a category--</option>
-                    <option value="aluguel">Aluguel</option>
-                    <option value="grocery">Grocery</option>
-                    <option value="home-spents">Home spents</option>
-                    <option value="taiane">Taiane</option>
-                    <option value="diego">Diego</option>
-                    <option value="dentist">Dentist</option>
-                  </select>
-                </div>
-
-                <button id="btn-input" disabled>Submit</button>
+        <div id="spending-month">
+            <h1>Spending overview</h1>
+            <div class="months-input">
+                <select name="category" id="months-select" value">
+                <option value="">Select month</option>
+                <option value="aluguel">january</option>
+                <option value="grocery">February</option>
+                <option value="home-spents">March</option>
+                <option value="taiane">Abril</option>
+                <option value="diego">Maio</option>
+                <option value="dentist">Junho</option>
+            </select>
             </div>
-            
+        </div>
+        <section id="expense-box">
+
+            <h2>Add an expense</h2>
+            <p>Enter your transaction details below.</p>
+        
+            <div id="expense-div">
+        
+                <div class="expense-input">
+                    <label for="name-input">Transaction name</label>
+                    <input
+                        type="text"
+                        id="name-input"
+                        placeholder="e.g. Grocery store"
+                        required
+                    >
+                </div>
+        
+                <div class="expense-input">
+                    <label for="amount-input">Amount</label>
+                    <input
+                        id="amount-input"
+                        placeholder="0.00"
+                        required
+                    >
+                </div>
+        
+                <div class="expense-input">
+                    <label for="data-input">Date</label>
+                    <input
+                        type="date"
+                        id="data-input"
+                        required
+                    >
+                </div>
+        
+                <div class="expense-input__category">
+                    <label for="category-select">Category</label>
+                    <select id="category-select">
+                        <option value="">Select category</option>
+                        <option value="aluguel">Housing & bills</option>
+                        <option value="grocery">Groceries</option>
+                        <option value="home-spents">Home expenses</option>
+                        <option value="taiane">Taiane</option>
+                        <option value="diego">Diego</option>
+                        <option value="dentist">Dentist</option>
+                    </select>
+
+                    <button id="btn-input" disabled>
+                        + Save expense
+                    </button>
+                </div>
+        
+               
+        
+            </div>
         </section>
 
         <div>

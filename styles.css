@@ -40,7 +40,7 @@ header{
 #main-div {
     margin-top: 72px;
     margin-left: 216px;
-    padding: 24px;
+    padding: 60px;
 }
 
 #features{
@@ -48,38 +48,113 @@ header{
 }
 
 .expense-input {
-   display: inline;
-    gap:10px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
 }
 
-#expense-div{
+.expense-input__category{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between; 
     
-    gap:8px;
+}
+
+#expense-div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px 18px;
+    justify-content: space-between;
 }
 
 #category-select{
     margin-bottom: 20px;
     width: 180px;
+    height: 40px;
+}
+
+#months-select{
+    width: 180px;
     height: 36px;
 }
+
+#spending-month{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#months-input{
+    bottom: 0;
+}
+
+#expense-box {
+    background-color: white;
+    padding: 26px;
+    border: 1px solid #dce5dc;
+    border-radius: 24px;
+    margin-bottom: 20px;
+}
+
+#expense-box h2 {
+    margin-bottom: 8px;
+}
+
+#expense-box p {
+    margin-top: 0;
+    margin-bottom: 28px;
+    color: #647067;
+}
+
 
 #name-input,
 #amount-input{
-    width: 180px;
-    height: 30px;
+    width: 100%;
+    height: 40px;
 }
 
-#btn-input:disabled{
-    background-color: gray;
+.expense-input label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #26382e;
 }
 
-#btn-input{
+.expense-input input,
+.expense-input select {
+    width: 100%;
+    height: 62px;
+    padding: 0 18px;
+    border: 1px solid #dce5dc;
+    border-radius: 4px;
+    background-color: white;
+    font-size: 17px;
+    font-weight: 500;
+    color: #a0a0a0;
+    box-sizing: border-box;
+}
+
+#data-input{
     width: 180px;
-    height: 36px;
-    font-size: 15px;
-    background-color: rgb(59, 59, 253);
+    height: 40px;
+}
+
+#btn-input {
+    width: 100%;
+    height: 40px;
+    align-self: end;
+    background-color: #3b25ff;
     color: white;
     border: none;
-    border-radius: 4px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+#btn-input:disabled {
+    background-color: gray;
+    cursor: not-allowed;
 }
 

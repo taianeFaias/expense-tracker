@@ -9,7 +9,7 @@
 
 body {
     margin: 0;
-    background-color: #e8f0e8;
+    background-color: #f8fff8;
     padding: 20px;
     
 }
@@ -29,7 +29,7 @@ header{
     padding: 0 28px;
     align-items: center;
     justify-content: space-between;
-    background-color: rgb(149, 186, 100);
+    background-color: #e8f0e8;
 }
 
 #nav-left-bar {
@@ -37,12 +37,17 @@ header{
     top: 0;
     left: 0;
     bottom: 0;
-    width: 180px;
+    width: 200px;
     padding: 0 18px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    background-color: rgba(32, 76, 54, 1);
+    background-color: #e8f0e8;
+}
+
+#logo{
+    width: 120px;
+    padding-top: 20px;
 }
 
 #main-div {
@@ -53,6 +58,29 @@ header{
 
 #features{
     list-style-type: none;
+    padding-left: 10px;
+    padding-top: 20px;
+    font-family: Inter;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px; /* 142.857% */
+}
+
+ul li{
+    font-size: 18px;
+    display: flex;
+    width: 120px;
+    padding-top: 30px;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-shrink: 0;
+}
+
+#workspace{
+    padding-top: 28px;
+    width: 100%;
+    text-align: center;
 }
 
 .expense-input {

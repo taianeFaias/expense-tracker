@@ -18,10 +18,10 @@
             <img id="logo" src="assets/logo.svg">
             <p id="workspace">WORKSPACE</p>
             <ul id="features">
-                <li>Overview</li>
-                <li>Transactions</li>
-                <li>Budget</li>
-                <li>Savings</li>
+                <li data-features="overview">Overview</li>
+                <li data-features="transactions">Transactions</li>
+                <li data-features="budget">Budget</li>
+                <li data-features="savings">Savings</li>
             </ul>
         </div>
 
@@ -40,7 +40,7 @@
             
             <div class="months-input">
                 <select name="category" id="months-select" value">
-                <option value="">Select month</option>
+                <option value="" id="month-text">Select month</option>
                 <option value="aluguel">january</option>
                 <option value="grocery">February</option>
                 <option value="home-spents">March</option>

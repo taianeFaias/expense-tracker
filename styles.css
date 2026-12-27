@@ -9,7 +9,7 @@
 
 body {
     margin: 0;
-    background-color: #f8fff8;
+    background-color: #E0E8DF;
     padding: 20px;
     font-family: "Figtree", "Inter", "Monteserrat", "Play", "Releway" ;    
     
@@ -30,7 +30,7 @@ header{
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    background-color: #e8f0e8;
+    background-color: #fff;
 }
 
 #logo{
@@ -50,24 +50,45 @@ header{
    
 }
 
+#spending-text h1{
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+#spending-text p{
+    margin-top: 0;
+    color: #8c8c8c;
+}
+
 #features{
     list-style-type: none;
     padding-left: 10px;
-    font-family: Inter;
+    letter-spacing: 1px;
     font-size: 14px;
     font-style: normal;
     font-weight: 400;
     line-height: 20px; /* 142.857% */
+    
 }
 
 ul li{
     font-size: 18px;
     display: flex;
-    width: 120px;
-    padding-top: 30px;
+    width: 200px;
+    margin-top: 20px;
+    padding: 14px;
     flex-direction: column;
     align-items: flex-start;
     flex-shrink: 0;
+    text-align: center;
+}
+
+[data-features="overview"]{
+    background-color: #E8F1E8;
+    border-radius: 8px;
+
+    
 }
 
 #workspace{
@@ -102,6 +123,11 @@ ul li{
 #months-select{
     width: 180px;
     height: 36px;
+    border: none;
+    background-color: #fff;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 16px;
 }
 
 #spending-month{

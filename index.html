@@ -4,6 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>expense tracker</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Play:wght@400;700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="styles.css"></link>
     <script src="expense-tracker.js" defer></script>
 </head>
@@ -20,15 +25,19 @@
             </ul>
         </div>
 
-        <div id="nav-top-bar">
-            <p>EXPENSE TRACKER</p>
-        </div>
+        <!-- <div id="nav-top-bar">
+            
+        </div> -->
 
     </header>
 
     <div id="main-div">
         <div id="spending-month">
-            <h1>Spending overview</h1>
+            <div id="spending-text">
+                <h1>Spending overview</h1>
+                <p>A clear picture of where your money goes</p>
+            </div>
+            
             <div class="months-input">
                 <select name="category" id="months-select" value">
                 <option value="">Select month</option>

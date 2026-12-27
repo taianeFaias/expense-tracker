@@ -227,7 +227,31 @@ ul li{
     border: 18px solid color(srgb 0.1255 0.298 0.2118);
     background-color: var(--bg);
     width: 300px;
+    color: #fff;
+    justify-content: space-between;
+    
 
+}
+
+#spents{
+    display: flex;
+    gap: 0px;
+}
+
+#spents img{
+    width: 25px;
+}
+
+#spents p{
+    margin: 10px; 
+    font-size: 18px;
+    letter-spacing: 0.8px;
+
+}
+
+#amount-spent{
+    font-size: 32px;
+    margin: 10px;
 }
 
 #budget-info{

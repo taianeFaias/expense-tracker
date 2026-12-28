@@ -38,5 +38,3 @@ No additional installations or build tools are required.
 
 The dashboard was initially designed in Figma and then translated into code. The desktop implementation follows the original design, while additional responsive layouts were developed to improve the experience on smaller screens.
 
-[View the Figma Design](https://www.figma.com/design/rscTKgb7wOv3fM7mtpBjWh/Untitled?node-id=1-6)
-
